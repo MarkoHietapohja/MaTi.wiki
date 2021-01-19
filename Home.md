@@ -1,0 +1,6 @@
+# Tukityöasema
+
+Tukihennkilön tehotyöaseman dokumentaatio.
+
+## WMVare-virtuaalikone
+Virtuaalikone luotiin Windows 10 64 bit oletusasetuksin. Asennusmedian polku `I:\ms\KJ\EN\SW_DVD9_Win_Pro_10_20H2_64BIT_English_Pro_Ent_EDU_N_MLF_-2_X22-41520.ISO`
