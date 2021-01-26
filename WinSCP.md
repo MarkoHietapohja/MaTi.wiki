@@ -20,6 +20,38 @@ Ohjelman lataus URL -osoitteesta `https://winscp.net/eng/download.php` asennushe
 > asennustyypin valinnaksi tyypillinen valinta
 > > ![asennsutyyppi](https://github.com/MarkoHietapohja/MaTi/blob/main/Docs/Pictures/K%C3%A4ytt%C3%B6liittym%C3%A4valinta.png)
 
+> käyttöliittymän alkuasetusvalinta
+> > ![Alkuasetus](https://github.com/MarkoHietapohja/MaTi/blob/main/Docs/Pictures/K%C3%A4ytt%C3%B6liittym%C3%A4valinta.png)
+
+> asenna
+> > ![asenna](https://github.com/MarkoHietapohja/MaTi/blob/main/Docs/Pictures/Asenna.png)
+
+> valitut asennusasetukset
+> > ```
+> > Destination location:
+> >       C:\Program Files (x86)\WinSCP
+
+> > Setup type:
+> >       Typical installation
+
+> > Selected components:
+> >       WinSCP application
+> >       Drag & drop shell extension (allows direct downloads, may require restart)
+> >       Pageant (SSH authentication agent)
+> >       PuTTYgen (key generator)
+> >       Translations
+
+> > Additional tasks:
+> >       Enable automatic check for application updates (recommended)
+> >          Enable collecting anonymous usage statistics
+> >       Create a desktop icon
+> >       Add upload shortcut to Explorer's 'Send to' context menu
+> >       Register to handle URL addresses
+
+> > Initial user settings (can be changed later)
+> >       Commander
+> > ```
+
 
 
 ## Käyttöliittymä
@@ -33,29 +65,5 @@ Ohjelman lataus URL -osoitteesta `https://winscp.net/eng/download.php` asennushe
 5. Oman koneen kansiot
 6. FTP-palvelimen kansiot
 
-Koodilohko
-```
-Destination location:
-      C:\Program Files (x86)\WinSCP
 
-Setup type:
-      Typical installation
-
-Selected components:
-      WinSCP application
-      Drag & drop shell extension (allows direct downloads, may require restart)
-      Pageant (SSH authentication agent)
-      PuTTYgen (key generator)
-      Translations
-
-Additional tasks:
-      Enable automatic check for application updates (recommended)
-         Enable collecting anonymous usage statistics
-      Create a desktop icon
-      Add upload shortcut to Explorer's 'Send to' context menu
-      Register to handle URL addresses
-
-Initial user settings (can be changed later)
-      Commander
-```
 
