@@ -1,5 +1,5 @@
 # WinSCP avoimen lähdekoodin ftp - asiakasohjelma
-WinSCP ohjelmistoa käytetään kotikoneelta etäopiskelussa käytetävien virtuaalokoneiden ja asennusmedioiden laataamiseen koulun ftp-palvelimelta `ftp://itftp.raisioakk.fi/`.
+WinSCP ohjelmistoa käytetään kotikoneelta etäopiskelussa käytetävien virtuaalokoneiden ja asennusmedioiden laataamiseen koulun ftp-palvelimelta `ftp://itftp.raisioakk.fi/`. Ftp-palvelin kuuntelee porttia 21.
 
 ## Asennus
 Ohjelman lataus URL -osoitteesta `https://winscp.net/eng/download.php` asennushetkellä versio 5.17.9
@@ -26,32 +26,47 @@ Ohjelman lataus URL -osoitteesta `https://winscp.net/eng/download.php` asennushe
 > asenna
 > > ![asenna](https://github.com/MarkoHietapohja/MaTi/blob/main/Docs/Pictures/Asenna.png)
 
-> valitut asennusasetukset
-> > ```
-> > Destination location:
-> >       C:\Program Files (x86)\WinSCP
+valitut asennusasetukset
+```
+Destination location:
+      C:\Program Files (x86)\WinSCP
 
-> > Setup type:
-> >       Typical installation
+Setup type:
+      Typical installation
 
-> > Selected components:
-> >       WinSCP application
-> >       Drag & drop shell extension (allows direct downloads, may require restart)
-> >       Pageant (SSH authentication agent)
-> >       PuTTYgen (key generator)
-> >       Translations
+Selected components:
+      WinSCP application
+      Drag & drop shell extension (allows direct downloads, may require restart)
+      Pageant (SSH authentication agent)
+      PuTTYgen (key generator)
+      Translations
 
-> > Additional tasks:
-> >       Enable automatic check for application updates (recommended)
-> >          Enable collecting anonymous usage statistics
-> >       Create a desktop icon
-> >       Add upload shortcut to Explorer's 'Send to' context menu
-> >       Register to handle URL addresses
+Additional tasks:
+      Enable automatic check for application updates (recommended)
+         Enable collecting anonymous usage statistics
+      Create a desktop icon
+      Add upload shortcut to Explorer's 'Send to' context menu
+      Register to handle URL addresses
 
-> > Initial user settings (can be changed later)
-> >       Commander
-> > ```
+Initial user settings (can be changed later)
+      Commander
+```
 
+> asennus valmis, Open Getting started page valinta avaa WinSCP dokumentaatio sivun 
+> > ![valmis](https://github.com/MarkoHietapohja/MaTi/blob/main/Docs/Pictures/WinSCP-finish%20valinnat.png)
+
+### It-opintojen ftp-palvelimen konfigurointi
+
+> | Numero | Asetus tai toiminto | Arvo|
+> |---|---|---|
+> 1. | File protocol | FTP
+> 2. | Encryption | Ei salausta (Non Encryption)
+> 3. | Host name | itftp.raisioakk.fi
+> 4. | Port number | 21 (FTP:n oletus)
+> 5. | User name | itedu
+> 6. | Password | Q2werty
+> 7. | Tallennuspainike | Save
+> 8. | Yhteydenmuodostuspainike | Login
 
 
 ## Käyttöliittymä
