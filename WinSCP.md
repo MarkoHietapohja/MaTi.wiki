@@ -71,14 +71,16 @@ Initial user settings (can be changed later)
 
 ## Käyttöliittymä
 
-![WinSCP käyttöliittymä](https://github.com/MarkoHietapohja/MaTi/blob/main/Docs/Pictures/WinSCP_K%C3%A4ytt%C3%B6liittym%C3%A4.png)
+| Numero | Toiminto |
+|---|---|
+1 | Otsikkopalkki
+2 | Valikkorivi
+3 | Painikevalikko
+4 | Istuntovälilehdet
+5 | Oman koneen kansiot
+6 | FTP-palvelimen kansiot
 
-1. Otsikkopalkki
-2. Valikkorivi
-3. Painikevalikko
-4. Istuntovälilehdet
-5. Oman koneen kansiot
-6. FTP-palvelimen kansiot
+![WinSCP käyttöliittymä](https://github.com/MarkoHietapohja/MaTi/blob/main/Docs/Pictures/WinSCP_K%C3%A4ytt%C3%B6liittym%C3%A4.png)
 
 
 
