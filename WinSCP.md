@@ -59,15 +59,15 @@ Initial user settings (can be changed later)
 
 > | Numero | Asetus tai toiminto | Arvo|
 > |---|---|---|
-> 1. | File protocol | FTP
-> 2. | Encryption | Ei salausta (Non Encryption)
-> 3. | Host name | itftp.raisioakk.fi
-> 4. | Port number | 21 (FTP:n oletus)
-> 5. | User name | itedu
-> 6. | Password | Q2werty
-> 7. | Tallennuspainike | Save
-> 8. | Yhteydenmuodostuspainike | Login
-
+> 1 | File protocol | FTP
+> 2 | Encryption | Ei salausta (Non Encryption)
+> 3 | Host name | itftp.raisioakk.fi
+> 4 | Port number | 21 (FTP:n oletus)
+> 5 | User name | itedu
+> 6 | Password | Q2werty
+> 7 | Tallennuspainike | Save
+> 8 | Yhteydenmuodostuspainike | Login
+![login ftp](https://github.com/MarkoHietapohja/MaTi/blob/main/Docs/Pictures/WinSCP%20login%20malli%20numeroin.png)
 
 ## Käyttöliittymä
 
