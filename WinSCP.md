@@ -18,3 +18,30 @@ Ohjelman lataus URL -osoitteesta `https://winscp.net/eng/download.php` asennushe
 4. Istuntovälilehdet
 5. Oman koneen kansiot
 6. FTP-palvelimen kansiot
+
+Koodilohko
+```
+Destination location:
+      C:\Program Files (x86)\WinSCP
+
+Setup type:
+      Typical installation
+
+Selected components:
+      WinSCP application
+      Drag & drop shell extension (allows direct downloads, may require restart)
+      Pageant (SSH authentication agent)
+      PuTTYgen (key generator)
+      Translations
+
+Additional tasks:
+      Enable automatic check for application updates (recommended)
+         Enable collecting anonymous usage statistics
+      Create a desktop icon
+      Add upload shortcut to Explorer's 'Send to' context menu
+      Register to handle URL addresses
+
+Initial user settings (can be changed later)
+      Commander
+```
+
