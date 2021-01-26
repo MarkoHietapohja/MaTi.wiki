@@ -1,7 +1,7 @@
-# WinSCP avoimen lähdekoodin ftp - asiakasohjelma versio 5.17.9
+# WinSCP avoimen lähdekoodin ftp - asiakasohjelma
 
 ## Asennus
-Ohjelman lataus URL -osoitteesta `https://winscp.net/eng/download.php`
+Ohjelman lataus URL -osoitteesta `https://winscp.net/eng/download.php` asennushetkellä versio 5.17.9
 
 1. latauspainike asennustiedostolle `WinSCP-5.17.9-Setup.exe`
 
