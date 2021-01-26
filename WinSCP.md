@@ -67,7 +67,7 @@ Initial user settings (can be changed later)
 > 6 | Password | Q2werty
 > 7 | Tallennuspainike | Save
 > 8 | Yhteydenmuodostuspainike | Login
-> > :warning: Tallenna yhteysasetukset Save painikkeella ennen Login painikkeenpainamista jotta tehdyt asetukset jää talteen.
+> > :warning: Tallenna yhteysasetukset Save (7) painikkeella ennen Login (8) painikkeenpainamista jotta tehdyt asetukset jää talteen.
 
 ![login ftp](https://github.com/MarkoHietapohja/MaTi/blob/main/Docs/Pictures/WinSCP%20login%20malli%20numeroin.png)
 
