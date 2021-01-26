@@ -52,7 +52,7 @@ Initial user settings (can be changed later)
       Commander
 ```
 
-> asennus valmis, Open Getting started page valinta avaa WinSCP dokumentaatio sivun 
+> asennus valmis, Open Getting started page valinta avaa WinSCP dokumentaatio sivun selaimeen
 > > ![valmis](https://github.com/MarkoHietapohja/MaTi/blob/main/Docs/Pictures/WinSCP-finish%20valinnat.png)
 
 ### It-opintojen ftp-palvelimen konfigurointi
