@@ -10,7 +10,7 @@ Perustyökalu sovellusten toiminnan selvittämiseen on Tehtävien hallinta. Se a
 
 ![tehtävienhallinta](https://github.com/MarkoHietapohja/MaTi/blob/main/Docs/Pictures/01_tehtavienhallinta.png)
 
-`Valikkorivi (1), välilehdet (2), lajittelupainike (3), käyttäjän käynnistämät sovellukset ja palvelut (5)`
+`Valikkorivi (1), välilehdet (2), lajittelupainike (3), käyttäjän käynnistämät sovellukset ja palvelut (4), taustapalvelut (5)`
 
 ![taskmanager](https://github.com/MarkoHietapohja/MaTi/blob/main/Docs/Pictures/02_taskmanager.png)
 
