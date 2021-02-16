@@ -5,3 +5,6 @@ Graafisesta käyttöliittymästä saadaan tietoja sovellusten avulla:
 - `Resurssienvalvonta` - (Resource Monitor)
 - `Suorituskyvyn valvonta` - (Performance Monitor)
 
+## Tehtävien hallinta
+Perustyökalu sovellusten toiminnan selvittämiseen on Tehtävien hallinta. Se avataan tehtäväpalkista hiiren 2-painikkeella.
+
